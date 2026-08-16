@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime / generated files
+monitor.log
+*.log
+state.json
+
+# Local Claude settings (may contain machine-specific paths)
+.claude/settings.local.json
+
+# Secrets — never commit (belt-and-suspenders; none are in the repo today)
+.env
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
